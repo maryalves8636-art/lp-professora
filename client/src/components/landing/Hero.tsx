@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Check, Star } from "lucide-react";
-import logoUrl from "@assets/generated_images/logo_for_profmaria_atividades.png";
-import ebookUrl from "@assets/generated_images/ebook_cover_mockup_planejamento_2026.png";
+import logoUrl from "@assets/logo-professora_1766506123309.png";
+import ebookUrl from "@assets/capa-ebook_1766506115790.jpg";
 
 export function Hero() {
   return (
@@ -69,12 +69,12 @@ export function Hero() {
               transition={{ duration: 0.8 }}
               className="order-1 lg:order-2 flex justify-center relative"
             >
-              <div className="relative w-full max-w-md aspect-[3/4]">
+              <div className="relative w-full max-w-md aspect-[9/12]">
                  <div className="absolute inset-0 bg-brand-purple/20 rounded-[2rem] transform rotate-3 blur-sm"></div>
                  <img 
                    src={ebookUrl} 
                    alt="Capa do Ebook Kit Planejamento Pedagógico 2026" 
-                   className="relative w-full h-full object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-500"
+                   className="relative w-full h-full object-cover rounded-2xl drop-shadow-2xl hover:scale-105 transition-transform duration-500"
                  />
                  
                  {/* Floating Stickers */}
