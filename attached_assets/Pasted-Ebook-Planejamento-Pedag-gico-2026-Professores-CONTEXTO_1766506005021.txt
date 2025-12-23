@@ -1,0 +1,232 @@
+Ebook Planejamento Pedagógico 2026 (Professores)
+CONTEXTO GERAL
+
+Atue como um Web Designer Sênior, UX/UI Designer e Especialista em Conversão (CRO).
+
+Seu objetivo é criar o design completo de uma página de vendas (landing page) para um ebook voltado a professores da Educação Infantil e Ensino Fundamental, com foco em planejamento pedagógico para 2026, seguindo rigorosamente a identidade visual e emocional fornecida por:
+
+Logo oficial da marca “ProfMaria Atividades”
+
+Mockup da capa do ebook “Kit Planejamento Pedagógico – Início de Ano 2026”
+
+👉 Essas duas imagens devem ser tratadas como a FONTE PRIMÁRIA de identidade visual, influenciando:
+
+Paleta de cores
+
+Tipografia
+
+Estilo gráfico
+
+Clima emocional
+
+Linguagem visual
+
+A página deve ser profissional, moderna, acolhedora e de alta conversão, sem parecer agressiva ou comercial demais.
+
+🔗 REFERÊNCIAS EXISTENTES (COERÊNCIA VISUAL)
+
+Manter alinhamento visual e de tom com:
+
+Página de captura: https://prof-cap.codexis.com.br/
+
+Página de obrigado: https://prof-cap.codexis.com.br/obrigado
+
+⚠️ Não copiar o layout, apenas harmonizar identidade, cores e sensação.
+
+🎨 DIRETRIZES VISUAIS (BASEADAS NAS IMAGENS)
+Paleta de Cores (derivada da capa e da logo)
+
+Roxo profundo / violeta → cor institucional (confiança, acolhimento, educação)
+
+Amarelo suave → destaque, CTA e pontos de atenção
+
+Verde quadro escolar → fundo de seções, contexto educacional
+
+Branco / off-white → respiro visual
+
+Detalhes em tons neutros para equilíbrio
+
+⚠️ Evitar cores agressivas ou contrastes excessivos.
+
+Tipografia
+
+Títulos: fonte forte, amigável e educacional (ex: Poppins, Montserrat, Nunito ou similar)
+
+Textos: fonte extremamente legível e confortável para leitura longa (ex: Inter, Open Sans)
+
+Destaques: uso pontual de peso, não de cores berrantes
+
+Estilo Visual
+
+Educacional moderno
+
+Acolhedor e humano
+
+Profissional, sem rigidez
+
+Uso de:
+
+Ícones escolares sutis
+
+Elementos gráficos que remetam a caderno, quadro, post-it
+
+Mockup do ebook sempre em destaque
+
+✨ INTERAÇÕES E ANIMAÇÕES
+
+Animações suaves de entrada (fade-in, slide-up)
+
+Microinterações em botões e cards
+
+Hover discreto em CTAs
+
+Accordion ou cards expansíveis para módulos
+
+Nada chamativo demais — animação deve transmitir calma
+
+🧱 ESTRUTURA DA PÁGINA
+1️⃣ HERO SECTION
+
+Logo no topo
+
+Mockup do ebook em destaque
+
+Headline principal:
+“Planejar o início do ano não precisa ser pesado”
+
+Subheadline:
+“Um material feito para te apoiar — não para te cobrar”
+
+CTA principal (amarelo suave):
+👉 Garanta agora o seu ebook
+
+Selo de confiança:
+Criado por professora • Pensado para a realidade da sala de aula
+
+2️⃣ SEÇÃO DE IDENTIFICAÇÃO (DOR REAL)
+
+Texto humanizado, com bastante respiro visual:
+
+O início do ano letivo costuma chegar com listas longas, expectativas altas e pouco tempo para respirar.
+Se você já sentiu ansiedade, cansaço ou insegurança nesse momento, saiba: isso é mais comum do que parece.
+
+3️⃣ PARA QUEM É ESTE MATERIAL
+
+Cards com ícones suaves:
+
+Organização sem rigidez
+
+Clareza sem cobrança
+
+Planejamento possível
+
+Respeito à realidade da professora
+
+4️⃣ UMA CONVERSA DE PROFESSORA PARA PROFESSORA
+
+Bloco com fundo suave:
+
+Sem método milagroso
+
+Sem perfeição
+
+Sem comparação
+
+Mensagem-chave:
+
+Aqui existe escuta, não cobrança.
+
+5️⃣ COMO USAR O MATERIAL
+
+Checklist visual:
+✔ Digital ou impresso
+✔ Sem ordem fixa
+✔ Use no seu tempo
+✔ Adapte à sua realidade
+✔ Guia, não regra
+
+6️⃣ O QUE VOCÊ VAI ENCONTRAR (MÓDULOS)
+
+Accordion ou cards:
+
+📘 Organização do Início do Ano
+
+📘 Planejamento Pedagógico Simplificado
+
+📘 Diagnóstico Inicial da Turma
+
+📘 Organização da Rotina do Professor
+
+📘 Uso Consciente de Atividades Prontas
+
+🎁 Bônus: Guia Rápido de Volta às Aulas
+
+7️⃣ FERRAMENTAS PRÁTICAS
+
+Destaque visual:
+
+Checklist do início do ano
+
+Planejamento das primeiras semanas (flexível)
+
+Mensagem:
+
+O planejamento acompanha o processo.
+Não o contrário.
+
+8️⃣ PROVA SOCIAL
+
+Cards com aspas, animação leve:
+
+Professora Ana L. — Fundamental I
+
+Professora Márcia R. — Educação Infantil
+
+Professora Renata S. — Rede Pública
+
+Professora Juliana M. — Ensino Fundamental
+
+9️⃣ SOBRE A AUTORA
+
+Nome: Maria Aparecida Alves Lima
+
+Professora e criadora do perfil @profmariaativividades
+
+Texto focado em prática real, vivência e escuta
+
+🔟 CTA FINAL
+
+Bloco com fundo diferenciado (verde ou roxo suave):
+
+“Comece o ano com mais clareza e menos peso”
+
+Você não precisa dar conta de tudo hoje.
+Precisa apenas de um ponto de partida seguro.
+
+👉 Garanta agora o seu ebook
+
+⚙️ REQUISITOS TÉCNICOS
+
+Responsivo (mobile-first)
+
+HTML + CSS + JS ou React
+
+Código organizado
+
+SEO básico
+
+Performance otimizada
+
+CTA pronto para integração com checkout
+
+🎯 OBJETIVO FINAL
+
+Criar uma página que:
+
+Acolha antes de vender
+
+Converse antes de convencer
+
+Use a identidade visual da capa e da logo como guia
+
+Faça a professora se sentir compreendida ao chegar
