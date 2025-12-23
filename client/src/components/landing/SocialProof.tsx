@@ -27,7 +27,7 @@ export function SocialProof() {
 
   return (
     <section className="py-24 bg-white">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-6 md:px-12">
         <h2 className="text-3xl md:text-4xl font-display font-bold text-brand-purple text-center mb-16">
           Quem já usou, aprovou
         </h2>

@@ -6,7 +6,7 @@ export function Tools() {
        {/* Background pattern */}
       <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(#ffffff 1px, transparent 1px)", backgroundSize: "30px 30px" }}></div>
 
-      <div className="container mx-auto px-4 relative z-10 text-center">
+      <div className="container mx-auto px-6 md:px-12 relative z-10 text-center">
         <h2 className="text-3xl md:text-4xl font-display font-bold mb-12">
           Ferramentas Práticas para o dia a dia
         </h2>

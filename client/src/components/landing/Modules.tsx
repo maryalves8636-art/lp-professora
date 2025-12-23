@@ -42,7 +42,7 @@ export function Modules() {
 
   return (
     <section className="py-20 bg-brand-offwhite">
-      <div className="container mx-auto px-4 max-w-4xl">
+      <div className="container mx-auto px-6 md:px-12 max-w-5xl">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-display font-bold text-brand-purple mb-4">
             O que você vai encontrar
